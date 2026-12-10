@@ -42,3 +42,37 @@
 [2026-12-04 17:15:27] git push: To https://github.com/Boomo2280/Boomo2280.github.io.git
    9e313f2..1cf3b07  main -> main
 [2026-12-04 17:15:27] готово: данные отправлены на GitHub
+[2026-12-08 19:19:56] === запуск ===
+[2026-12-08 19:19:56] git: C:\Program Files\Git\cmd\git.EXE
+[2026-12-08 19:19:59] git pull --rebase --autostash: Already up to date.
+[2026-12-08 19:21:57] === запуск ===
+[2026-12-08 19:21:57] git: C:\Program Files\Git\cmd\git.EXE
+[2026-12-08 19:21:58] git pull --rebase --autostash: Already up to date.
+[2026-12-08 19:26:19] обновление прошло с ошибками (частей с ошибкой: 2); отправляю то, что получилось
+[2026-12-08 19:26:19] git commit -m Автообновление данных 08.12.2026 19:26: [main 19e057c] Автообновление данных 08.12.2026 19:26
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ delete mode 100644 news_img/121c66d61903.jpg
+ delete mode 100644 news_img/3326451610f6.jpg
+ delete mode 100644 news_img/6382d50a5c5a.jpg
+[2026-12-08 19:26:23] git push: To https://github.com/Boomo2280/Boomo2280.github.io.git
+   1c18043..19e057c  main -> main
+[2026-12-08 19:26:23] готово: данные отправлены на GitHub
+[2026-12-09 16:49:00] === запуск ===
+[2026-12-09 16:49:00] git: C:\Program Files\Git\cmd\git.EXE
+[2026-12-09 16:49:02] git pull --rebase --autostash: Already up to date.
+[2026-12-09 16:49:07] git commit -m Автообновление данных 09.12.2026 16:49: [main 36a46dd] Автообновление данных 09.12.2026 16:49
+ 4 files changed, 4 insertions(+), 3 deletions(-)
+ create mode 100644 news_img/121c66d61903.jpg
+ create mode 100644 news_img/3326451610f6.jpg
+ create mode 100644 news_img/6382d50a5c5a.jpg
+[2026-12-09 16:49:10] git push: To https://github.com/Boomo2280/Boomo2280.github.io.git
+   19e057c..36a46dd  main -> main
+[2026-12-09 16:49:10] готово: данные отправлены на GitHub
+[2026-12-10 17:28:17] === запуск ===
+[2026-12-10 17:28:17] git: C:\Program Files\Git\cmd\git.EXE
+[2026-12-10 17:28:19] git pull --rebase --autostash: Already up to date.
+[2026-12-10 17:28:23] git commit -m Автообновление данных 10.12.2026 17:28: [main 2a95db7] Автообновление данных 10.12.2026 17:28
+ 2 files changed, 3 insertions(+), 4 deletions(-)
+[2026-12-10 17:28:26] git push: To https://github.com/Boomo2280/Boomo2280.github.io.git
+   36a46dd..2a95db7  main -> main
+[2026-12-10 17:28:26] готово: данные отправлены на GitHub
